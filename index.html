@@ -1,0 +1,1541 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRIMELAB AI — Цифровые сотрудники для роста бизнеса</title>
+  <meta name="description" content="Агентство AI-систем и автоматизации для малого и среднего бизнеса СНГ. Создаём цифровых сотрудников, автоматизируем процессы и масштабируем бизнес без пропорционального роста команды.">
+  <meta property="og:title" content="PRIMELAB AI — Цифровые сотрудники для роста бизнеса">
+  <meta property="og:description" content="Агентство AI-систем и автоматизации для малого и среднего бизнеса СНГ. Создаём цифровых сотрудников, автоматизируем процессы и масштабируем бизнес без пропорционального роста команды.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://primelab-ai.com/">
+  <meta property="og:image" content="https://primelab-ai.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:site_name" content="PRIMELAB AI">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PRIMELAB AI — Цифровые сотрудники для роста бизнеса">
+  <meta name="twitter:description" content="Агентство AI-систем и автоматизации для малого и среднего бизнеса СНГ.">
+  <meta name="twitter:image" content="https://primelab-ai.com/og.png">
+  <style>
+    @font-face { font-family: 'Inter'; src: url('fonts/inter-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Inter'; src: url('fonts/inter-500.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Inter'; src: url('fonts/inter-600.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Inter'; src: url('fonts/inter-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Manrope'; src: url('fonts/manrope-500.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Manrope'; src: url('fonts/manrope-600.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Manrope'; src: url('fonts/manrope-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Manrope'; src: url('fonts/manrope-800.woff2') format('woff2'); font-weight: 800; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Space Grotesk'; src: url('fonts/space-grotesk-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Space Grotesk'; src: url('fonts/space-grotesk-500.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Space Grotesk'; src: url('fonts/space-grotesk-600.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Space Grotesk'; src: url('fonts/space-grotesk-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+    :root {
+      --bg: #0B0F14;
+      --surface: #0F1720;
+      --surface-light: #151E2A;
+      --surface-card: #111A24;
+      --surface-glass: rgba(15, 23, 32, 0.72);
+      --border: rgba(148, 163, 184, 0.14);
+      --border-strong: rgba(148, 163, 184, 0.24);
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --accent-blue: #3B82F6;
+      --accent-cyan: #06B6D4;
+      --accent-gradient: linear-gradient(135deg, #3B82F6 0%, #06B6D4 100%);
+      --glow-blue: rgba(59, 130, 246, 0.35);
+      --glow-cyan: rgba(6, 182, 212, 0.35);
+      --radius: 16px;
+      --radius-sm: 10px;
+      --max-width: 1200px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Manrope', sans-serif;
+      margin: 0;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    ul, ol { margin: 0; padding: 0; list-style: none; }
+    img, svg { display: block; max-width: 100%; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section { padding: 100px 0; position: relative; }
+    .section-header {
+      text-align: left;
+      max-width: 720px;
+      margin: 0 0 56px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'Space Grotesk', monospace;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-cyan);
+      margin-bottom: 20px;
+    }
+
+    .eyebrow::before {
+      content: '//';
+      color: var(--accent-blue);
+      font-weight: 700;
+    }
+
+    .section-title {
+      font-size: clamp(32px, 5vw, 48px);
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    .section-subtitle {
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.7;
+      max-width: 600px;
+    }
+
+    .gradient-text {
+      background: var(--accent-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 14px 28px;
+      border-radius: var(--radius-sm);
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent-gradient);
+      color: #fff;
+      box-shadow: 0 0 24px rgba(59, 130, 246, 0.35);
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 4px 30px rgba(59, 130, 246, 0.5); }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+    }
+    .btn-secondary:hover { border-color: var(--accent-cyan); background: rgba(6, 182, 212, 0.08); }
+
+    .btn-link {
+      color: var(--accent-cyan);
+      padding: 0;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .btn-link:hover { color: var(--accent-blue); }
+
+    /* Dot grid */
+    .dot-grid {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-image: radial-gradient(rgba(148, 163, 184, 0.18) 1px, transparent 1px);
+      background-size: 32px 32px;
+      mask-image: radial-gradient(ellipse at center, black 0%, transparent 70%);
+      -webkit-mask-image: radial-gradient(ellipse at center, black 0%, transparent 70%);
+    }
+
+    /* Glass & tech frame */
+    .glass {
+      background: var(--surface-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .tech-frame { position: relative; }
+    .tech-frame::before,
+    .tech-frame::after {
+      content: '';
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      border-color: var(--accent-cyan);
+      border-style: solid;
+      pointer-events: none;
+      opacity: 0.7;
+    }
+    .tech-frame::before { top: -1px; left: -1px; border-width: 2px 0 0 2px; border-top-left-radius: 3px; }
+    .tech-frame::after { bottom: -1px; right: -1px; border-width: 0 2px 2px 0; border-bottom-right-radius: 3px; }
+
+    /* Nav */
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      height: 72px;
+      display: flex;
+      align-items: center;
+      background: rgba(11, 15, 20, 0.75);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav .container { display: flex; align-items: center; justify-content: space-between; }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      letter-spacing: 0.02em;
+    }
+    .logo-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: #1A2330;
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-weight: 800;
+      line-height: 1;
+      position: relative;
+      overflow: hidden;
+    }
+    .logo-mark .logo-p {
+      font-size: 24px;
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      margin-bottom: -2px;
+      color: #F8FAFC;
+      line-height: 0.95;
+    }
+    .logo-mark .logo-ai {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--accent-cyan);
+      line-height: 1;
+      text-transform: uppercase;
+    }
+    .logo-text { display: flex; flex-direction: column; line-height: 1.1; }
+    .logo-text .logo-name { font-size: 18px; font-weight: 700; letter-spacing: 0.02em; color: var(--text); line-height: 1.1; }
+    .logo-text .logo-sub {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      color: var(--accent-cyan);
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+
+    .nav-links { display: flex; align-items: center; gap: 32px; }
+    .nav-links a { font-size: 14px; font-weight: 500; color: var(--muted); transition: color 0.2s; }
+    .nav-links a:hover { color: var(--text); }
+
+    .nav-actions { display: flex; align-items: center; gap: 12px; }
+    .nav-actions .btn { padding: 10px 20px; font-size: 14px; }
+
+    .nav-toggle {
+      display: none;
+      width: 40px;
+      height: 40px;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 5px;
+      color: var(--text);
+    }
+    .nav-toggle span { display: block; width: 22px; height: 2px; background: currentColor; transition: 0.2s; }
+
+    /* Hero */
+    .hero {
+      padding-top: 160px;
+      padding-bottom: 120px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero .container {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 60px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'Space Grotesk', monospace;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent-blue);
+      background: rgba(59, 130, 246, 0.10);
+      border: 1px solid rgba(59, 130, 246, 0.25);
+      border-radius: 999px;
+      padding: 8px 16px;
+      margin-bottom: 28px;
+    }
+    .hero-badge::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent-blue);
+      box-shadow: 0 0 10px var(--accent-blue);
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 6.5vw, 72px);
+      font-weight: 800;
+      line-height: 1.05;
+      margin-bottom: 24px;
+    }
+    .hero p {
+      font-size: clamp(17px, 2vw, 20px);
+      color: var(--muted);
+      max-width: 540px;
+      margin-bottom: 36px;
+      line-height: 1.7;
+    }
+    .hero-actions { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .hero-actions .btn { padding: 16px 32px; font-size: 16px; }
+
+    .hero-visual { position: relative; }
+    .flow-panel {
+      position: relative;
+      padding: 28px;
+      border-radius: var(--radius);
+      background: linear-gradient(180deg, rgba(15, 23, 32, 0.9) 0%, rgba(11, 15, 20, 0.95) 100%);
+      border: 1px solid var(--border);
+      box-shadow: 0 25px 80px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+    }
+    .flow-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: 'Space Grotesk', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent-blue);
+      margin-bottom: 24px;
+    }
+    .flow-header .status {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--accent-cyan);
+    }
+    .flow-header .status::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent-cyan);
+      box-shadow: 0 0 8px var(--accent-cyan);
+      animation: pulse 1.8s infinite;
+    }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+
+    .flow-list { display: flex; flex-direction: column; gap: 14px; }
+    .flow-node {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 18px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      position: relative;
+      transition: all 0.2s;
+    }
+    .flow-node:hover { border-color: rgba(59, 130, 246, 0.4); background: rgba(59, 130, 246, 0.06); }
+    .flow-node.active { border-color: rgba(6, 182, 212, 0.5); background: rgba(6, 182, 212, 0.08); box-shadow: 0 0 20px rgba(6, 182, 212, 0.12); }
+    .flow-node.active .node-icon { background: rgba(6, 182, 212, 0.2); color: var(--accent-cyan); }
+    .node-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.05);
+      display: grid;
+      place-items: center;
+      color: var(--muted);
+      flex-shrink: 0;
+    }
+    .node-icon svg { width: 18px; height: 18px; }
+    .node-label { font-weight: 600; font-size: 14px; }
+    .flow-connector {
+      position: absolute;
+      left: 50%;
+      bottom: -15px;
+      transform: translateX(-50%);
+      width: 2px;
+      height: 16px;
+      background: linear-gradient(to bottom, var(--accent-blue), var(--accent-cyan));
+      opacity: 0.5;
+    }
+    .flow-node:last-child .flow-connector { display: none; }
+    .flow-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-family: 'Space Grotesk', monospace;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .flow-footer .metric { color: var(--accent-cyan); font-weight: 600; }
+
+    /* Stats */
+    .stats { padding: 40px 0 80px; }
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+    .stat-card {
+      padding: 28px;
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--border);
+      text-align: left;
+      transition: all 0.2s;
+    }
+    .stat-card:hover { border-color: rgba(59, 130, 246, 0.3); background: rgba(59, 130, 246, 0.04); }
+    .stat-value {
+      font-family: 'Manrope', sans-serif;
+      font-size: clamp(32px, 4vw, 44px);
+      font-weight: 800;
+      background: var(--accent-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 8px;
+    }
+    .stat-label { color: var(--muted); font-size: 14px; }
+
+    /* Target audience */
+    .audience-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .audience-card {
+      padding: 32px;
+      border-radius: var(--radius);
+      background: var(--surface-card);
+      border: 1px solid var(--border);
+      transition: all 0.2s;
+    }
+    .audience-card:hover { border-color: rgba(59, 130, 246, 0.35); }
+    .audience-card h3 {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .audience-card ul li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 12px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.5;
+    }
+    .audience-card ul li::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent-cyan);
+      margin-top: 7px;
+      flex-shrink: 0;
+    }
+
+    /* Industries */
+    .cases-tabs {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-family: 'Manrope', sans-serif;
+      font-weight: 600;
+      font-size: 14px;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.02);
+      transition: all 0.2s;
+    }
+    .tab-btn:hover { border-color: var(--accent-blue); color: var(--text); }
+    .tab-btn.active { background: rgba(59, 130, 246, 0.15); border-color: var(--accent-blue); color: var(--accent-blue); }
+
+    .case-panel { display: none; animation: fadeIn 0.35s ease; }
+    .case-panel.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+    .case-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .case-block {
+      padding: 32px;
+      border-radius: var(--radius);
+      background: var(--surface-card);
+      border: 1px solid var(--border);
+      min-height: 320px;
+      display: flex;
+      flex-direction: column;
+    }
+    .case-block h4 {
+      font-family: 'Space Grotesk', monospace;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+    .case-block p, .case-block ul {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.7;
+    }
+    .case-block ul { margin-top: auto; }
+    .case-block ul li {
+      margin-bottom: 8px;
+      padding-left: 18px;
+      position: relative;
+    }
+    .case-block ul li::before {
+      content: '•';
+      position: absolute;
+      left: 0;
+      color: var(--accent-blue);
+    }
+    .case-metric {
+      font-family: 'Manrope', sans-serif;
+      font-size: clamp(36px, 4vw, 52px);
+      font-weight: 800;
+      background: var(--accent-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-top: auto;
+    }
+
+    /* Products */
+    .products-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-bottom: 64px; }
+    .product-card {
+      padding: 36px;
+      border-radius: var(--radius);
+      background: var(--surface-card);
+      border: 1px solid var(--border);
+      transition: all 0.25s;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .product-card:hover { transform: translateY(-6px); border-color: rgba(59, 130, 246, 0.4); box-shadow: 0 20px 60px rgba(0,0,0,0.35); }
+    .product-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: var(--accent-gradient);
+      opacity: 0.6;
+    }
+    .product-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+    .product-name {
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+    .product-price {
+      font-family: 'Space Grotesk', monospace;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent-cyan);
+      background: rgba(6, 182, 212, 0.10);
+      border: 1px solid rgba(6, 182, 212, 0.25);
+      padding: 6px 12px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    .product-desc { color: var(--muted); font-size: 15px; line-height: 1.7; margin-bottom: 24px; }
+    .product-result {
+      margin-top: auto;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--text);
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .product-result span { color: var(--accent-cyan); }
+
+    /* Solutions categories */
+    .solutions-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+    .solution-card {
+      padding: 24px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--border);
+      text-align: center;
+      transition: all 0.2s;
+    }
+    .solution-card:hover { border-color: var(--accent-blue); background: rgba(59, 130, 246, 0.06); }
+    .solution-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: rgba(59, 130, 246, 0.12);
+      display: grid;
+      place-items: center;
+      color: var(--accent-blue);
+      margin: 0 auto 16px;
+    }
+    .solution-icon svg { width: 22px; height: 22px; }
+    .solution-title { font-size: 15px; font-weight: 700; margin-bottom: 8px; }
+    .solution-desc { color: var(--muted); font-size: 13px; line-height: 1.5; }
+
+    /* How it works */
+    .process-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+    .steps-list { display: flex; flex-direction: column; gap: 24px; }
+    .step-item {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .step-num-circle {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: rgba(59, 130, 246, 0.12);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      font-family: 'Space Grotesk', monospace;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--accent-blue);
+      flex-shrink: 0;
+    }
+    .step-content h3 {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .step-content p {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    .before-after-wrap { display: flex; flex-direction: column; gap: 24px; }
+    .ba-card {
+      padding: 28px;
+      border-radius: var(--radius);
+      background: var(--surface-card);
+      border: 1px solid var(--border);
+    }
+    .ba-card.before { border-left: 3px solid var(--muted); }
+    .ba-card.after { border-left: 3px solid var(--accent-cyan); }
+    .ba-title {
+      font-family: 'Space Grotesk', monospace;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+      color: var(--muted);
+    }
+    .ba-card.after .ba-title { color: var(--accent-cyan); }
+    .ba-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 10px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .ba-list li::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--muted);
+      margin-top: 7px;
+      flex-shrink: 0;
+    }
+    .ba-card.after .ba-list li { color: var(--text); }
+    .ba-card.after .ba-list li::before { background: var(--accent-cyan); }
+
+    /* CTA */
+    .cta { text-align: center; }
+    .cta-box {
+      padding: 80px 40px;
+      border-radius: var(--radius);
+      background: linear-gradient(180deg, rgba(15, 23, 32, 0.95) 0%, rgba(11, 15, 20, 0.98) 100%);
+      border: 1px solid var(--border);
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-box::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: var(--accent-gradient);
+      opacity: 0.6;
+    }
+    .cta-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'Space Grotesk', monospace;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: var(--accent-cyan);
+      background: rgba(6, 182, 212, 0.10);
+      border: 1px solid rgba(6, 182, 212, 0.25);
+      border-radius: 999px;
+      padding: 8px 16px;
+      margin-bottom: 24px;
+    }
+    .cta-badge::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent-cyan);
+      box-shadow: 0 0 10px var(--accent-cyan);
+    }
+    .cta-title { font-size: clamp(28px, 4vw, 48px); font-weight: 800; margin-bottom: 16px; }
+    .cta-subtitle { color: var(--muted); font-size: 18px; max-width: 560px; margin: 0 auto 36px; line-height: 1.7; }
+    .cta-form {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      max-width: 520px;
+      margin: 0 auto 16px;
+      flex-wrap: wrap;
+    }
+    .cta-form input {
+      flex: 1 1 280px;
+      min-width: 260px;
+      padding: 16px 20px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text);
+      font-size: 15px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .cta-form input::placeholder { color: var(--muted); }
+    .cta-form input:focus { border-color: var(--accent-blue); }
+    .cta-form .btn { padding: 16px 28px; }
+    .cta-note { color: var(--muted); font-size: 13px; }
+    .form-message { margin-top: 12px; font-size: 14px; min-height: 22px; }
+    .form-message.success { color: var(--accent-cyan); }
+    .form-message.error { color: #ef4444; }
+
+    /* Footer */
+    .footer { padding: 64px 0 32px; border-top: 1px solid var(--border); }
+    .footer-grid { display: grid; grid-template-columns: 1.5fr repeat(3, 1fr); gap: 48px; margin-bottom: 48px; }
+    .footer-brand p { color: var(--muted); font-size: 14px; line-height: 1.7; margin-top: 16px; max-width: 280px; }
+    .footer-col h5 { font-size: 14px; font-weight: 700; margin-bottom: 20px; color: var(--text); }
+    .footer-col a { display: block; color: var(--muted); font-size: 14px; margin-bottom: 12px; transition: color 0.2s; }
+    .footer-col a:hover { color: var(--accent-cyan); }
+    .socials { display: flex; gap: 12px; margin-top: 20px; }
+    .social {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      color: var(--muted);
+      font-family: 'Space Grotesk', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      transition: all 0.2s;
+    }
+    .social:hover { border-color: var(--accent-cyan); color: var(--accent-cyan); background: rgba(6, 182, 212, 0.08); }
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* Scroll hint */
+    .scroll-hint {
+      position: absolute;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      font-family: 'Space Grotesk', monospace;
+      font-size: 10px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      opacity: 0.5;
+    }
+    .scroll-hint svg { width: 16px; height: 16px; animation: bounce 2s infinite; }
+    @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
+
+    /* Mobile menu */
+    .mobile-menu {
+      position: fixed;
+      top: 72px;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(11, 15, 20, 0.98);
+      backdrop-filter: blur(20px);
+      z-index: 999;
+      padding: 32px 24px;
+      display: none;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a { font-size: 20px; font-weight: 600; color: var(--text); }
+    .mobile-menu .btn { width: 100%; justify-content: center; }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .hero .container { grid-template-columns: 1fr; gap: 48px; }
+      .hero-visual { order: -1; }
+      .flow-panel { max-width: 480px; margin: 0 auto; }
+      .process-grid { grid-template-columns: 1fr; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .case-grid, .products-grid, .footer-grid { grid-template-columns: repeat(2, 1fr); }
+      .audience-grid { grid-template-columns: repeat(2, 1fr); }
+      .solutions-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    @media (max-width: 768px) {
+      .section { padding: 72px 0; }
+      .nav-links, .nav-actions { display: none; }
+      .nav-toggle { display: flex; }
+      .hero { padding-top: 120px; padding-bottom: 80px; }
+      .hero h1 { font-size: 36px; }
+      .stats-grid, .case-grid, .products-grid, .audience-grid, .solutions-grid, .footer-grid, .before-after-wrap { grid-template-columns: 1fr; }
+      .stats-grid { gap: 16px; }
+      .section-header { margin-bottom: 40px; }
+      .cta-box { padding: 48px 24px; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      .scroll-hint { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="nav">
+    <div class="container">
+      <a href="#" class="logo">
+        <span class="logo-mark">
+          <span class="logo-p">P</span>
+          <span class="logo-ai">AI</span>
+        </span>
+        <div class="logo-text">
+          <span class="logo-name">PRIMELAB</span>
+          <span class="logo-sub">AI</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#products">Продукты</a>
+        <a href="#cases">Кейсы</a>
+        <a href="#process">Процесс</a>
+        <a href="#audit">Аудит</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#cta" class="btn btn-primary">Получить демо</a>
+      </div>
+
+      <button class="nav-toggle" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#products">Продукты</a>
+    <a href="#cases">Кейсы</a>
+    <a href="#process">Процесс</a>
+    <a href="#audit">Аудит</a>
+    <a href="#cta" class="btn btn-primary">Получить демо</a>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="dot-grid"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">AI-системы, которые приносят измеримый результат</div>
+        <h1>
+          Цифровые сотрудники<br>
+          для <span class="gradient-text">роста бизнеса</span>
+        </h1>
+        <p>
+          Агентство AI-систем и автоматизации для малого и среднего бизнеса СНГ. Помогаем компаниям создавать цифровых сотрудников, автоматизировать процессы и масштабироваться без пропорционального роста команды.
+        </p>
+        <div class="hero-actions">
+          <a href="#cta" class="btn btn-primary">
+            Получить демо
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="#cases" class="btn btn-secondary">Смотреть кейсы</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="flow-panel tech-frame">
+          <div class="flow-header">
+            <span>Automation Flow · Active</span>
+            <span class="status">Running</span>
+          </div>
+          <div class="flow-list">
+            <div class="flow-node">
+              <span class="flow-connector"></span>
+              <span class="node-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+              <span class="node-label">Lead Generation</span>
+            </div>
+            <div class="flow-node">
+              <span class="flow-connector"></span>
+              <span class="node-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M12 8v8"/><path d="M8 12h8"/></svg></span>
+              <span class="node-label">AI SDR</span>
+            </div>
+            <div class="flow-node active">
+              <span class="flow-connector"></span>
+              <span class="node-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg></span>
+              <span class="node-label">Квалификация</span>
+            </div>
+            <div class="flow-node">
+              <span class="flow-connector"></span>
+              <span class="node-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5c-1.5 0-2.8 1.4-3 2-3.5 1.5-11 2-14 5 2-1 5-2 8-2 2 0 2.5.5 3 1 1 1.5 1 5 1.5 5.5.5 1.5 2 2.5 3.5 2.5 2 0 3.5-1.5 3.5-3.5 0-1.5-1-2.5-2-3.5.5-1.5 0-4-1.5-5.5Z"/><path d="M2 12v6"/></svg></span>
+              <span class="node-label">CRM Update</span>
+            </div>
+            <div class="flow-node">
+              <span class="node-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></span>
+              <span class="node-label">Sales Team</span>
+            </div>
+          </div>
+          <div class="flow-footer">
+            <span>● Running</span>
+            <span class="metric">1,247 leads/day</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      Scroll
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-value">47+</div>
+          <div class="stat-label">внедрённых AI-систем</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">×2.8</div>
+          <div class="stat-label">средний рост конверсии</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">14 дн</div>
+          <div class="stat-label">до первого результата</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">500+</div>
+          <div class="stat-label">часов экономии в месяц</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Target audience -->
+  <section class="section" id="audience">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Кому подходит</div>
+        <h2 class="section-title">Идеальный клиент <span class="gradient-text">PRIMELAB AI</span></h2>
+        <p class="section-subtitle">Мы работаем с компаниями, у которых есть повторяющиеся процессы и потенциал масштабирования.</p>
+      </div>
+
+      <div class="audience-grid">
+        <div class="audience-card tech-frame">
+          <h3>Профиль компании</h3>
+          <ul>
+            <li>от 20 до 500 сотрудников</li>
+            <li>выручка от 50 млн ₽ до 5 млрд ₽</li>
+            <li>уже использует CRM</li>
+            <li>собственник хочет масштабироваться</li>
+          </ul>
+        </div>
+        <div class="audience-card tech-frame">
+          <h3>Лучшие отрасли</h3>
+          <ul>
+            <li>Производство</li>
+            <li>Строительство</li>
+            <li>Логистика</li>
+            <li>Оптовая торговля</li>
+            <li>Профессиональные услуги</li>
+          </ul>
+        </div>
+        <div class="audience-card tech-frame">
+          <h3>Фокус на высокий ROI</h3>
+          <p style="color:var(--muted);font-size:15px;line-height:1.7;margin:0 0 16px;">Продукты окупаются через снижение затрат и рост эффективности. Поэтому приоритет отдаём проектам с чёткой экономикой:</p>
+          <ul>
+            <li>автоматизация рутинных операций</li>
+            <li>интеграция CRM, ERP и 1С</li>
+            <li>AI-агенты для продаж и операций</li>
+            <li>корпоративные базы знаний</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cases -->
+  <section class="section" id="cases">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Кейсы</div>
+        <h2 class="section-title">Измеримые результаты <span class="gradient-text">по отраслям</span></h2>
+        <p class="section-subtitle">Пять реальных сценариев автоматизации: Производство, Строительство, Логистика, Оптовая торговля, Профессиональные услуги.</p>
+      </div>
+
+      <div class="cases-tabs">
+        <button class="tab-btn active" data-tab="case1">Производство</button>
+        <button class="tab-btn" data-tab="case2">Строительство</button>
+        <button class="tab-btn" data-tab="case3">Логистика</button>
+        <button class="tab-btn" data-tab="case4">Оптовая торговля</button>
+        <button class="tab-btn" data-tab="case5">Услуги</button>
+      </div>
+
+      <div id="case1" class="case-panel active">
+        <div class="case-grid">
+          <div class="case-block">
+            <h4>Задача</h4>
+            <p>Убрать ручную работу с документами, заявками, закупками и контролём производства. Сократить операционные потери.</p>
+            <ul>
+              <li>документы</li>
+              <li>закупки</li>
+              <li>заявки</li>
+              <li>контроль производства</li>
+            </ul>
+          </div>
+          <div class="case-block">
+            <h4>Решение</h4>
+            <ul>
+              <li>AI Документооборот</li>
+              <li>AI Закупщик</li>
+              <li>CRM Automation</li>
+              <li>AI Операционный помощник</li>
+            </ul>
+          </div>
+          <div class="case-block">
+            <h4>Результат</h4>
+            <div class="case-metric">-32%</div>
+            <p>операционных расходов</p>
+            <div class="case-metric" style="font-size:36px;margin-top:16px;">+40%</div>
+            <p>скорость обработки документов</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="case2" class="case-panel">
+        <div class="case-grid">
+          <div class="case-block">
+            <h4>Задача</h4>
+            <p>Автоматизировать тендеры, сметы, согласования с подрядчиками и документооборот на объектах.</p>
+            <ul>
+              <li>тендеры</li>
+              <li>сметы</li>
+              <li>согласования</li>
+              <li>подрядчики</li>
+            </ul>
+          </div>
+          <div class="case-block">
+            <h4>Решение</h4>
+            <ul>
+              <li>AI Генератор КП</li>
+              <li>AI Документооборот</li>
+              <li>AI Операционный помощник</li>
+              <li>Корпоративный AI-поиск</li>
+            </ul>
+          </div>
+          <div class="case-block">
+            <h4>Результат</h4>
+            <div class="case-metric">-25%</div>
+            <p>время подготовки смет</p>
+            <div class="case-metric" style="font-size:36px;margin-top:16px;">+50%</div>
+            <p>скорость согласований</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="case3" class="case-panel">
+        <div class="case-grid">
+          <div class="case-block">
+            <h4>Задача</h4>
+            <p>Оптимизировать обработку заявок, маршруты, документы и коммуникации между водителями, клиентами и складом.</p>
+            <ul>
+              <li>заявки</li>
+              <li>маршруты</li>
+              <li>документы</li>
+              <li>коммуникации</li>
+            </ul>
+          </div>
+          <div class="case-block">
+            <h4>Решение</h4>
+            <ul>
+              <li>AI SDR для заявок</li>
+              <li>AI Документооборот</li>
+              <li>AI Аналитик компании</li>
+              <li>AI Чат-боты</li>
+            </ul>
+          </div>
+          <div class="case-block">
+            <h4>Результат</h4>
+            <div class="case-metric">×2.4</div>
+            <p>конверсия первичных заявок</p>
+            <div class="case-metric" style="font-size:36px;margin-top:16px;">14 дн</div>
+            <p>срок внедрения MVP</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="case4" class="case-panel">
+        <div class="case-grid">
+          <div class="case-block">
+            <h4>Задача</h4>
+            <p>Ускорить обработку заказов, продажи, работу CRM и отчётность. Уменьшить зависимость от ключевых менеджеров.</p>
+            <ul>
+              <li>обработка заказов</li>
+              <li>CRM</li>
+              <li>продажи</li>
+              <li>отчётность</li>
+            </ul>
+          </div>
+          <div class="case-block">
+            <h4>Решение</h4>
+            <ul>
+              <li>AI SDR</li>
+              <li>AI Контроль отдела продаж</li>
+              <li>CRM Automation</li>
+              <li>AI Аналитик компании</li>
+            </ul>
+          </div>
+          <div class="case-block">
+            <h4>Результат</h4>
+            <div class="case-metric">+38%</div>
+            <p>конверсии после внедрения AI SDR</p>
+            <div class="case-metric" style="font-size:36px;margin-top:16px;">3 мес</div>
+            <p>до выхода на плановые метрики</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="case5" class="case-panel">
+        <div class="case-grid">
+          <div class="case-block">
+            <h4>Задача</h4>
+            <p>Снять рутину с юристов, бухгалтеров, консультантов и маркетологов: документы, отчёты, первичная коммуникация.</p>
+            <ul>
+              <li>юристы</li>
+              <li>бухгалтерия</li>
+              <li>консалтинг</li>
+              <li>маркетинговые агентства</li>
+            </ul>
+          </div>
+          <div class="case-block">
+            <h4>Решение</h4>
+            <ul>
+              <li>AI Документооборот</li>
+              <li>Корпоративный AI-поиск</li>
+              <li>AI Генератор КП</li>
+              <li>AI Операционный помощник</li>
+            </ul>
+          </div>
+          <div class="case-block">
+            <h4>Результат</h4>
+            <div class="case-metric">500+</div>
+            <p>часов экономии в месяц</p>
+            <div class="case-metric" style="font-size:36px;margin-top:16px;">-30%</div>
+            <p>время на подготовку документов</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="section" id="products">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Продуктовая линейка</div>
+        <h2 class="section-title">Готовые продукты вместо <span class="gradient-text">продажи часов</span></h2>
+        <p class="section-subtitle">От аудита до комплексного внедрения и подписки. Каждый продукт даёт конкретный результат и измеримый ROI.</p>
+      </div>
+
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="product-top">
+            <div>
+              <div class="product-name">AI Audit</div>
+              <div class="product-desc">Карта автоматизации компании. Выявляем процессы, которые можно отдать AI, и считаем потенциальную экономию.</div>
+            </div>
+            <div class="product-price">100–300 тыс ₽</div>
+          </div>
+          <div class="product-result"><span>Результат:</span> карта автоматизации с ROI-оценкой и приоритетами</div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-top">
+            <div>
+              <div class="product-name">AI Sprint</div>
+              <div class="product-desc">Создание первого работающего AI-решения за 2–4 недели. Быстрая проверка гипотезы и первый измеримый эффект.</div>
+            </div>
+            <div class="product-price">300–700 тыс ₽</div>
+          </div>
+          <div class="product-result"><span>Результат:</span> работающий пилот и понимание масштабируемости</div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-top">
+            <div>
+              <div class="product-name">AI Transformation</div>
+              <div class="product-desc">Комплексное внедрение цифровых сотрудников в продажи, операции и back office. Полная автоматизация процесса.</div>
+            </div>
+            <div class="product-price">1–5 млн ₽</div>
+          </div>
+          <div class="product-result"><span>Результат:</span> внедрённые AI-системы, дашборды и процессы без ручного труда</div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-top">
+            <div>
+              <div class="product-name">AI Partner</div>
+              <div class="product-desc">Постоянное развитие автоматизации компании. Подписка на развитие AI-систем, поддержку и новые внедрения.</div>
+            </div>
+            <div class="product-price">100–500 тыс ₽/мес</div>
+          </div>
+          <div class="product-result"><span>Результат:</span> команда AI-разработки на аутсорсе без найма в штат</div>
+        </div>
+      </div>
+
+      <div class="section-header" style="margin-top:80px;">
+        <div class="eyebrow">Категории решений</div>
+        <h2 class="section-title">Что мы <span class="gradient-text">строим</span></h2>
+      </div>
+
+      <div class="solutions-grid">
+        <div class="solution-card">
+          <div class="solution-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg></div>
+          <div class="solution-title">AI Sales Department</div>
+          <div class="solution-desc">AI SDR, контроль продаж, генератор КП</div>
+        </div>
+        <div class="solution-card">
+          <div class="solution-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+          <div class="solution-title">AI Operations</div>
+          <div class="solution-desc">Операционный помощник и аналитик</div>
+        </div>
+        <div class="solution-card">
+          <div class="solution-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5c-1.5 0-2.8 1.4-3 2-3.5 1.5-11 2-14 5 2-1 5-2 8-2 2 0 2.5.5 3 1 1 1.5 1 5 1.5 5.5.5 1.5 2 2.5 3.5 2.5 2 0 3.5-1.5 3.5-3.5 0-1.5-1-2.5-2-3.5.5-1.5 0-4-1.5-5.5Z"/><path d="M2 12v6"/></svg></div>
+          <div class="solution-title">AI Back Office</div>
+          <div class="solution-desc">Документооборот и AI-закупщик</div>
+        </div>
+        <div class="solution-card">
+          <div class="solution-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+          <div class="solution-title">Корпоративный AI-поиск</div>
+          <div class="solution-desc">Внутренний ChatGPT по базе знаний</div>
+        </div>
+        <div class="solution-card">
+          <div class="solution-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <div class="solution-title">AI HR</div>
+          <div class="solution-desc">AI-рекрутер и онбординг</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="section" id="process">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Процесс</div>
+        <h2 class="section-title">Как работает <span class="gradient-text">AI Transformation</span></h2>
+        <p class="section-subtitle">От аудита до внедрения — каждый этап прозрачен, измерим и управляем.</p>
+      </div>
+
+      <div class="process-grid">
+        <div class="steps-list">
+          <div class="step-item">
+            <div class="step-num-circle">01</div>
+            <div class="step-content">
+              <h3>AI Audit</h3>
+              <p>Изучаем текущие процессы, выявляем точки потерь и замеряем базовые метрики. Даём карту автоматизации с ROI.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num-circle">02</div>
+            <div class="step-content">
+              <h3>Дизайн системы</h3>
+              <p>Проектируем архитектуру: какие цифровые сотрудники нужны, какие интеграции, какая логика работы.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num-circle">03</div>
+            <div class="step-content">
+              <h3>AI Sprint</h3>
+              <p>За 2–4 недели создаём первого цифрового сотрудника и получаем первый измеримый результат.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num-circle">04</div>
+            <div class="step-content">
+              <h3>AI Transformation / AI Partner</h3>
+              <p>Внедряем комплексную систему или развиваем автоматизацию ежемесячно. Дашборд с метриками в реальном времени.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="before-after-wrap">
+          <div class="ba-card before">
+            <div class="ba-title">До автоматизации</div>
+            <ul class="ba-list">
+              <li>Заявка</li>
+              <li>Менеджер вручную</li>
+              <li>Excel / заметки</li>
+              <li>Потеря данных</li>
+              <li>Долгий ответ</li>
+            </ul>
+          </div>
+          <div class="ba-card after">
+            <div class="ba-title">После автоматизации</div>
+            <ul class="ba-list">
+              <li>Заявка поступает</li>
+              <li>AI SDR квалифицирует</li>
+              <li>CRM обновляется автоматически</li>
+              <li>Менеджер получает горячий лид</li>
+              <li>Ответ за 2 минуты</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section cta" id="cta">
+    <div class="container">
+      <div class="cta-box">
+        <div class="cta-badge">Старт с AI Audit</div>
+        <h2 class="cta-title">Готовы создать цифровых <span class="gradient-text">сотрудников</span>?</h2>
+        <p class="cta-subtitle">Проведём бесплатный разговор, оценим процессы и предложим первый шаг — AI Audit или AI Sprint.</p>
+        <form class="cta-form" id="ctaForm">
+          <input type="email" name="email" placeholder="ваш@email.com" required>
+          <button type="submit" class="btn btn-primary">Получить аудит</button>
+        </form>
+        <p class="cta-note">Бесплатно. Без обязательств. Ответим в течение 2 часов.</p>
+        <div class="form-message" id="formMessage"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-mark">
+              <span class="logo-p">P</span>
+              <span class="logo-ai">AI</span>
+            </span>
+            <div class="logo-text">
+              <span class="logo-name">PRIMELAB</span>
+              <span class="logo-sub">AI</span>
+            </div>
+          </a>
+          <p>Агентство AI-систем и автоматизации для малого и среднего бизнеса СНГ. Создаём цифровых сотрудников для роста бизнеса.</p>
+          <div class="socials">
+            <a href="#" class="social" aria-label="Telegram">TG</a>
+            <a href="#" class="social" aria-label="LinkedIn">LI</a>
+            <a href="#" class="social" aria-label="VK">VK</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Продукты</h5>
+          <a href="#products">AI Audit</a>
+          <a href="#products">AI Sprint</a>
+          <a href="#products">AI Transformation</a>
+          <a href="#products">AI Partner</a>
+        </div>
+        <div class="footer-col">
+          <h5>Решения</h5>
+          <a href="#products">AI Sales Department</a>
+          <a href="#products">AI Operations</a>
+          <a href="#products">AI Back Office</a>
+          <a href="#products">AI HR</a>
+          <a href="#products">Корпоративный AI-поиск</a>
+        </div>
+        <div class="footer-col">
+          <h5>Компания</h5>
+          <a href="#cases">Кейсы</a>
+          <a href="#process">Процесс</a>
+          <a href="#cta">Контакты</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year">2025</span> PRIMELAB AI. Все права защищены.</span>
+        <div style="display:flex;gap:24px;">
+          <a href="#" style="color:var(--muted);">Политика конфиденциальности</a>
+          <a href="#" style="color:var(--muted);">Условия использования</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Auto year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile menu
+    const navToggle = document.querySelector('.nav-toggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    navToggle.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', isOpen);
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Tabs
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const casePanels = document.querySelectorAll('.case-panel');
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabBtns.forEach(b => b.classList.remove('active'));
+        casePanels.forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        const target = document.getElementById(btn.dataset.tab);
+        if (target) target.classList.add('active');
+      });
+    });
+
+    // CTA form
+    const ctaForm = document.getElementById('ctaForm');
+    const formMessage = document.getElementById('formMessage');
+    ctaForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const email = ctaForm.email.value.trim();
+      if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        formMessage.textContent = 'Пожалуйста, введите корректный email.';
+        formMessage.className = 'form-message error';
+        return;
+      }
+      formMessage.textContent = 'Спасибо! Мы свяжемся с вами в течение 2 часов.';
+      formMessage.className = 'form-message success';
+      ctaForm.reset();
+      setTimeout(() => {
+        formMessage.textContent = '';
+        formMessage.className = 'form-message';
+      }, 5000);
+    });
+  </script>
+</body>
+</html>
