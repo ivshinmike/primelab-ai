@@ -798,6 +798,30 @@
     .cta-form input:focus { border-color: var(--accent-blue); }
     .cta-form .btn { padding: 16px 28px; }
     .cta-note { color: var(--muted); font-size: 13px; }
+    .cta-consent {
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 8px;
+      margin: 12px auto 0;
+      max-width: 640px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.5;
+    }
+    .cta-consent input { margin-top: 3px; }
+    .cta-consent a { color: var(--accent-cyan); text-decoration: underline; }
+    .form-trap {
+      position: absolute !important;
+      width: 1px !important;
+      height: 1px !important;
+      padding: 0 !important;
+      margin: -1px !important;
+      overflow: hidden !important;
+      clip: rect(0, 0, 0, 0) !important;
+      white-space: nowrap !important;
+      border: 0 !important;
+    }
     .form-message { margin-top: 12px; font-size: 14px; min-height: 22px; }
     .form-message.success { color: var(--accent-cyan); }
     .form-message.error { color: #ef4444; }
@@ -835,6 +859,42 @@
       flex-wrap: wrap;
       gap: 12px;
     }
+
+    .cookie-banner {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--surface-glass);
+      backdrop-filter: blur(20px);
+      border-top: 1px solid var(--border);
+      padding: 16px 24px;
+      z-index: 1000;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .cookie-banner.visible { display: flex; }
+    .cookie-banner p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+      flex: 1;
+      min-width: 240px;
+    }
+    .cookie-banner a { color: var(--accent-cyan); }
+    .cookie-banner button {
+      background: var(--accent-gradient);
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .cookie-banner button:hover { opacity: 0.9; }
 
     /* Scroll hint */
     .scroll-hint {
@@ -930,7 +990,7 @@
       </nav>
 
       <div class="nav-actions">
-        <a href="#cta" class="btn btn-primary">Получить демо</a>
+        <a href="#cta" class="btn btn-primary">Получить аудит</a>
       </div>
 
       <button class="nav-toggle" aria-label="Открыть меню" aria-expanded="false">
@@ -946,7 +1006,7 @@
     <a href="#cases">Кейсы</a>
     <a href="#process">Процесс</a>
     <a href="#audit">Аудит</a>
-    <a href="#cta" class="btn btn-primary">Получить демо</a>
+    <a href="#cta" class="btn btn-primary">Получить аудит</a>
   </div>
 
   <!-- Hero -->
@@ -964,7 +1024,7 @@
         </p>
         <div class="hero-actions">
           <a href="#cta" class="btn btn-primary">
-            Получить демо
+            Получить аудит
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
           </a>
           <a href="#cases" class="btn btn-secondary">Смотреть кейсы</a>
@@ -1421,12 +1481,23 @@
         <div class="cta-badge">Старт с AI Audit</div>
         <h2 class="cta-title">Готовы создать цифровых <span class="gradient-text">сотрудников</span>?</h2>
         <p class="cta-subtitle">Проведём бесплатный разговор, оценим процессы и предложим первый шаг — AI Audit или AI Sprint.</p>
-        <form class="cta-form" id="ctaForm">
-          <input type="email" name="email" placeholder="ваш@email.com" required>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <input type="email" name="email" placeholder="ваш@email.com" autocomplete="email" maxlength="254" required>
+          <label class="form-trap" aria-hidden="true">
+            Компания
+            <input type="text" name="company" tabindex="-1" autocomplete="off">
+          </label>
+          <input type="hidden" name="started_at" id="formStartedAt">
           <button type="submit" class="btn btn-primary">Получить аудит</button>
         </form>
+        <label class="cta-consent">
+          <input type="checkbox" id="privacyConsent" required>
+          <span>Я согласен на обработку email для ответа на обращение и принимаю
+            <a href="/privacy" target="_blank" rel="noopener">политику конфиденциальности</a>.
+          </span>
+        </label>
         <p class="cta-note">Бесплатно. Без обязательств. Ответим в течение 2 часов.</p>
-        <div class="form-message" id="formMessage"></div>
+        <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
       </div>
     </div>
   </section>
@@ -1482,14 +1553,31 @@
         <span>© <span id="year">2025</span> PRIMELAB AI. Все права защищены.</span>
         <div style="display:flex;gap:24px;flex-wrap:wrap;">
           <a href="mailto:info@primelab-ai.com" style="color:var(--muted);">info@primelab-ai.com</a>
-          <a href="#" style="color:var(--muted);">Политика конфиденциальности</a>
-          <a href="#" style="color:var(--muted);">Условия использования</a>
+          <a href="/offer" style="color:var(--muted);">Оферта</a>
+          <a href="/privacy" style="color:var(--muted);">Политика конфиденциальности</a>
+          <a href="/registry" style="color:var(--muted);">Реестр обработок</a>
         </div>
       </div>
     </div>
   </footer>
 
+  <div class="cookie-banner" id="cookieBanner">
+    <p>Мы используем cookies для корректной работы сайта. Продолжая пользоваться сайтом, вы соглашаетесь с <a href="/privacy">Политикой конфиденциальности</a>.</p>
+    <button onclick="acceptCookies()">Принять</button>
+  </div>
+
   <script>
+    // Cookie banner
+    (function() {
+      if (!localStorage.getItem('cookiesAccepted')) {
+        document.getElementById('cookieBanner').classList.add('visible');
+      }
+      window.acceptCookies = function() {
+        localStorage.setItem('cookiesAccepted', 'true');
+        document.getElementById('cookieBanner').classList.remove('visible');
+      };
+    })();
+
     // Auto year
     document.getElementById('year').textContent = new Date().getFullYear();
 
@@ -1523,7 +1611,12 @@
     // CTA form
     const ctaForm = document.getElementById('ctaForm');
     const formMessage = document.getElementById('formMessage');
-    ctaForm.addEventListener('submit', (e) => {
+    const privacyConsent = document.getElementById('privacyConsent');
+    const formStartedAt = document.getElementById('formStartedAt');
+    const submitButton = ctaForm.querySelector('button[type="submit"]');
+    formStartedAt.value = String(Date.now());
+
+    ctaForm.addEventListener('submit', async (e) => {
       e.preventDefault();
       const email = ctaForm.email.value.trim();
       if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
@@ -1531,13 +1624,46 @@
         formMessage.className = 'form-message error';
         return;
       }
-      formMessage.textContent = 'Спасибо! Мы свяжемся с вами в течение 2 часов.';
-      formMessage.className = 'form-message success';
-      ctaForm.reset();
-      setTimeout(() => {
-        formMessage.textContent = '';
-        formMessage.className = 'form-message';
-      }, 5000);
+      if (!privacyConsent.checked) {
+        formMessage.textContent = 'Подтвердите согласие на обработку email.';
+        formMessage.className = 'form-message error';
+        return;
+      }
+
+      submitButton.disabled = true;
+      formMessage.textContent = 'Отправляем заявку…';
+      formMessage.className = 'form-message';
+
+      try {
+        const response = await fetch('/api/lead.php', {
+          method: 'POST',
+          headers: {
+            'Accept': 'application/json',
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify({
+            email,
+            company: ctaForm.company.value,
+            started_at: Number(formStartedAt.value),
+            consent: true
+          })
+        });
+        const result = await response.json().catch(() => ({}));
+        if (!response.ok || !result.ok) {
+          throw new Error('lead_not_accepted');
+        }
+
+        formMessage.textContent = `Спасибо! Заявка ${result.lead_id} принята. Мы свяжемся с вами в течение 2 часов.`;
+        formMessage.className = 'form-message success';
+        ctaForm.reset();
+        privacyConsent.checked = false;
+        formStartedAt.value = String(Date.now());
+      } catch {
+        formMessage.textContent = 'Не удалось отправить заявку. Напишите нам: info@primelab-ai.com';
+        formMessage.className = 'form-message error';
+      } finally {
+        submitButton.disabled = false;
+      }
     });
   </script>
 </body>

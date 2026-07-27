@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Реестр обработок персональных данных — PRIMELAB AI</title>
+  <meta name="description" content="Реестр обработок персональных данных PRIMELAB AI в соответствии со статьей 22 Федерального закона №152-ФЗ.">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <style>
+    @font-face { font-family: 'Inter'; src: url('fonts/inter-400.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+    @font-face { font-family: 'Inter'; src: url('fonts/inter-500.woff2') format('woff2'); font-weight: 500; font-display: swap; }
+    @font-face { font-family: 'Inter'; src: url('fonts/inter-600.woff2') format('woff2'); font-weight: 600; font-display: swap; }
+    @font-face { font-family: 'Inter'; src: url('fonts/inter-700.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+    @font-face { font-family: 'Manrope'; src: url('fonts/manrope-600.woff2') format('woff2'); font-weight: 600; font-display: swap; }
+    @font-face { font-family: 'Manrope'; src: url('fonts/manrope-700.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+    @font-face { font-family: 'Manrope'; src: url('fonts/manrope-800.woff2') format('woff2'); font-weight: 800; font-display: swap; }
+    @font-face { font-family: 'Space Grotesk'; src: url('fonts/space-grotesk-500.woff2') format('woff2'); font-weight: 500; font-display: swap; }
+    :root {
+      --bg: #0B0F14;
+      --surface: #0F1720;
+      --surface-light: #151E2A;
+      --border: rgba(148, 163, 184, 0.14);
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --accent-blue: #3B82F6;
+      --accent-cyan: #06B6D4;
+      --radius: 16px;
+      --max-width: 1000px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    a { color: var(--accent-cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(11, 15, 20, 0.92);
+      backdrop-filter: blur(16px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .header-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 18px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      font-size: 20px;
+      color: var(--text);
+      letter-spacing: -0.02em;
+    }
+    .logo span { color: var(--accent-cyan); }
+    .nav { display: flex; gap: 24px; font-size: 14px; }
+    .nav a { color: var(--muted); }
+    .nav a:hover { color: var(--accent-cyan); }
+    main {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+    .doc-meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 32px;
+      font-family: 'Space Grotesk', monospace;
+    }
+    h1 {
+      font-family: 'Manrope', sans-serif;
+      font-size: clamp(28px, 5vw, 40px);
+      font-weight: 800;
+      margin: 0 0 16px;
+      line-height: 1.15;
+    }
+    h2 {
+      font-family: 'Manrope', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      margin: 48px 0 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    h3 {
+      font-family: 'Manrope', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      margin: 32px 0 12px;
+    }
+    p { margin: 0 0 16px; }
+    ul { margin: 0 0 16px; padding-left: 24px; }
+    li { margin-bottom: 8px; }
+    .processing {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    .processing h3 { margin-top: 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0 32px;
+      font-size: 14px;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      color: var(--muted);
+      font-weight: 600;
+      width: 220px;
+      font-family: 'Space Grotesk', monospace;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    td { color: var(--text); }
+    .summary-table th, .summary-table td { border: 1px solid var(--border); }
+    .summary-table th { background: var(--surface-light); }
+    .footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .footer-links { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 12px; }
+    @media (max-width: 640px) {
+      .header-inner { flex-direction: column; gap: 12px; align-items: flex-start; }
+      main { padding: 40px 20px; }
+      .nav { flex-wrap: wrap; gap: 16px; }
+      table { font-size: 13px; }
+      th, td { padding: 8px; }
+      th { width: 140px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="/" class="logo"><span>PRIME</span>LAB AI</a>
+      <nav class="nav">
+        <a href="/">Главная</a>
+        <a href="/offer">Оферта</a>
+        <a href="/privacy">Политика</a>
+        <a href="mailto:info@primelab-ai.com">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="doc-meta">Дата составления: 2026-07-14 | Обновление: 2026-07-17 | Оператор: Ившин М. В., ИНН 343800010504</div>
+    <h1>Реестр обработок персональных данных</h1>
+    <p>Настоящий Реестр разработан в соответствии со <strong>статьёй 22 Федерального закона от 27.07.2006 №152-ФЗ «О персональных данных»</strong>.</p>
+
+    <div class="processing">
+      <h3>Обработка №1. Заявки с сайта primelab-ai.com</h3>
+      <table>
+        <tr><th>Цель обработки</th><td>Связь с потенциальным клиентом: ответы на обращения, отправка КП, follow-up</td></tr>
+        <tr><th>Категории субъектов</th><td>Посетители сайта, оставившие заявку через форму «Связаться»</td></tr>
+        <tr><th>Перечень ПДн</th><td>Имя, e-mail, телефон, текст сообщения, опционально — название компании</td></tr>
+        <tr><th>Правовое основание</th><td>Согласие субъекта (галочка под формой + чекбокс required)</td></tr>
+        <tr><th>Способы обработки</th><td>Сбор, запись, систематизация, накопление, хранение, использование, удаление</td></tr>
+        <tr><th>Срок хранения</th><td>До завершения обработки обращения + 12 месяцев</td></tr>
+        <tr><th>Средства защиты</th><td>TLS 1.2+ при передаче; хранение в локальной БД шлюза primelab-ai-gateway (SQLite); audit log в той же БД</td></tr>
+        <tr><th>Передача третьим лицам</th><td>Нет. Только Оператор.</td></tr>
+        <tr><th>Трансграничная передача</th><td>Нет.</td></tr>
+        <tr><th>Источник получения</th><td>Субъект ПДн (заполняет форму лично)</td></tr>
+      </table>
+    </div>
+
+    <div class="processing">
+      <h3>Обработка №2. Переписка с клиентами (e-mail, Telegram, мессенджеры)</h3>
+      <table>
+        <tr><th>Цель обработки</th><td>Ведение деловой переписки, обсуждение проектов, отправка КП и follow-up</td></tr>
+        <tr><th>Категории субъектов</th><td>Клиенты, потенциальные клиенты, подписанты договоров</td></tr>
+        <tr><th>Перечень ПДн</th><td>Имя, должность, e-mail, телефон, мессенджер-ник, текст переписки, реквизиты компании (при заключении договора)</td></tr>
+        <tr><th>Правовое основание</th><td>Согласие (при первом контакте) или необходимость исполнения договора</td></tr>
+        <tr><th>Способы обработки</th><td>Сбор, запись, накопление, хранение, использование, передача (в архив)</td></tr>
+        <tr><th>Срок хранения</th><td>5 лет после окончания договора (бухгалтерский и налоговый учёт)</td></tr>
+        <tr><th>Средства защиты</th><td>TLS 1.2+; почта на Яндекс 360 (2FA); локальные бэкапы критичных переписок; PII-фильтр в шлюзе при обработке ИИ</td></tr>
+        <tr><th>Передача третьим лицам</th><td>Нет. Почта обрабатывается Оператором и Яндексом (как провайдером, в рамках DPA).</td></tr>
+        <tr><th>Трансграничная передача</th><td>Яндекс 360 размещает данные на серверах в РФ. Трансграничной передачи нет.</td></tr>
+        <tr><th>Источник получения</th><td>Субъект ПДн (пишет сам)</td></tr>
+      </table>
+    </div>
+
+    <div class="processing">
+      <h3>Обработка №3. Реквизиты клиентов (юридические лица, ИП)</h3>
+      <table>
+        <tr><th>Цель обработки</th><td>Заключение и исполнение договоров, формирование чеков в «Мой налог»</td></tr>
+        <tr><th>Категории субъектов</th><td>Контрагенты — юридические лица и ИП</td></tr>
+        <tr><th>Перечень ПДн</th><td>Наименование, ИНН, КПП, ОГРН/ОГРНИП, расчётный счёт, БИК, юридический адрес; ФИО и должность подписанта; контактные данные подписанта</td></tr>
+        <tr><th>Правовое основание</th><td>Необходимость исполнения договора + обязанности, предусмотренные законом (налоговый учёт)</td></tr>
+        <tr><th>Способы обработки</th><td>Сбор, запись, систематизация, хранение, использование, передача (в ФНС при формировании чека)</td></tr>
+        <tr><th>Срок хранения</th><td>5 лет после окончания договора</td></tr>
+        <tr><th>Средства защиты</th><td>Локальное хранение, шифрование системного диска средствами ОС, 2FA на всех учётных записях</td></tr>
+        <tr><th>Передача третьим лицам</th><td>ФНС (формирование чека в «Мой налог»); банк (при приёме платежей)</td></tr>
+        <tr><th>Трансграничная передача</th><td>Нет.</td></tr>
+        <tr><th>Источник получения</th><td>Субъект ПДн / представитель субъекта</td></tr>
+      </table>
+    </div>
+
+    <div class="processing">
+      <h3>Обработка №4. Аналитика посещений сайта primelab-ai.com</h3>
+      <table>
+        <tr><th>Цель обработки</th><td>Улучшение работы сайта, анализ поведения пользователей</td></tr>
+        <tr><th>Категории субъектов</th><td>Все посетители сайта</td></tr>
+        <tr><th>Перечень ПДн</th><td>IP-адрес, тип браузера и ОС, страницы, источник перехода (referrer)</td></tr>
+        <tr><th>Правовое основание</th><td>Согласие (через cookie-баннер, отображаемый при первом посещении сайта)</td></tr>
+        <tr><th>Способы обработки</th><td>Сбор, запись, систематизация, хранение, использование, удаление</td></tr>
+        <tr><th>Срок хранения</th><td>12 месяцев</td></tr>
+        <tr><th>Средства защиты</th><td>Технические журналы сервера; сторонние аналитические сервисы не подключены</td></tr>
+        <tr><th>Передача третьим лицам</th><td>Нет.</td></tr>
+        <tr><th>Трансграничная передача</th><td>Нет.</td></tr>
+        <tr><th>Источник получения</th><td>Автоматический сбор при посещении сайта</td></tr>
+      </table>
+    </div>
+
+    <div class="processing">
+      <h3>Обработка №5. Логи шлюза primelab-ai-gateway (аудит-трейл ИИ)</h3>
+      <table>
+        <tr><th>Цель обработки</th><td>Доказательство корректной обработки данных по 152-ФЗ; отладка и улучшение ИИ-системы</td></tr>
+        <tr><th>Категории субъектов</th><td>Все, чьи тексты проходили через ИИ-шлюз (в т.ч. сам Оператор при тестировании)</td></tr>
+        <tr><th>Перечень ПДн</th><td>SHA-256 хэш текста, длина текста, уровень конфиденциальности, факт PII-фильтра, модель, длительность, токены in/out, ошибки. Сам текст не сохраняется — только хэш.</td></tr>
+        <tr><th>Правовое основание</th><td>Согласие (в рамках согласия на обработку при заполнении форм) + законный интерес Оператора в обеспечении безопасности</td></tr>
+        <tr><th>Способы обработки</th><td>Сбор, запись, хранение, использование (для аудита), удаление</td></tr>
+        <tr><th>Срок хранения</th><td>12 месяцев</td></tr>
+        <tr><th>Средства защиты</th><td>SQLite с threading.Lock, доступ только с локальной рабочей станции, бэкап раз в неделю</td></tr>
+        <tr><th>Передача третьим лицам</th><td>Нет.</td></tr>
+        <tr><th>Трансграничная передача</th><td>Нет.</td></tr>
+        <tr><th>Источник получения</th><td>Оператор (собственные действия) + субъекты ПДн (через формы сайта и переписку)</td></tr>
+      </table>
+    </div>
+
+    <div class="processing">
+      <h3>Обработка №6. Cookies</h3>
+      <table>
+        <tr><th>Цель обработки</th><td>Корректная работа сайта, аналитика</td></tr>
+        <tr><th>Категории субъектов</th><td>Все посетители сайта</td></tr>
+        <tr><th>Перечень ПДн</th><td>Cookies (сессии, предпочтения, аналитика)</td></tr>
+        <tr><th>Правовое основание</th><td>Согласие (через cookie-баннер)</td></tr>
+        <tr><th>Способы обработки</th><td>Сбор, использование, удаление</td></tr>
+        <tr><th>Срок хранения</th><td>До 12 месяцев (зависит от типа cookie)</td></tr>
+        <tr><th>Средства защиты</th><td>Браузер пользователя; пользователь может отключить cookies</td></tr>
+        <tr><th>Передача третьим лицам</th><td>Нет.</td></tr>
+        <tr><th>Трансграничная передача</th><td>Нет.</td></tr>
+        <tr><th>Источник получения</th><td>Автоматический сбор при посещении сайта</td></tr>
+      </table>
+    </div>
+
+    <h2>Сводная таблица</h2>
+    <table class="summary-table">
+      <tr>
+        <th>№</th>
+        <th>Обработка</th>
+        <th>Правовое основание</th>
+        <th>Срок</th>
+        <th>Трансгран.</th>
+      </tr>
+      <tr><td>1</td><td>Заявки с сайта</td><td>Согласие</td><td>12 мес.</td><td>Нет</td></tr>
+      <tr><td>2</td><td>Переписка с клиентами</td><td>Согласие / договор</td><td>5 лет</td><td>Нет</td></tr>
+      <tr><td>3</td><td>Реквизиты клиентов</td><td>Договор + закон</td><td>5 лет</td><td>Нет</td></tr>
+      <tr><td>4</td><td>Аналитика посещений</td><td>Согласие</td><td>12 мес.</td><td>Нет</td></tr>
+      <tr><td>5</td><td>Логи ИИ-шлюза</td><td>Согласие + законный интерес</td><td>12 мес.</td><td>Нет</td></tr>
+      <tr><td>6</td><td>Cookies</td><td>Согласие</td><td>до 12 мес.</td><td>Нет</td></tr>
+    </table>
+
+    <h2>Публикация и обновление</h2>
+    <p>Актуальная версия Реестра размещена по адресу <a href="https://primelab-ai.com/registry">primelab-ai.com/registry</a>. Дата последнего обновления: 2026-07-17.</p>
+    <p>Реестр обновляется при каждом изменении обработок ПДн (новая форма, новый сервис, новый способ сбора).</p>
+    <p><strong>Регистрация в Роскомнадзоре</strong> решается при достижении объёмов обработки, установленных законодательством РФ.</p>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="/">Главная</a>
+      <a href="/offer">Публичная оферта</a>
+      <a href="/privacy">Политика конфиденциальности</a>
+      <a href="mailto:info@primelab-ai.com">info@primelab-ai.com</a>
+    </div>
+    <div>© 2026 PRIMELAB AI. Все права защищены.</div>
+  </footer>
+</body>
+</html>

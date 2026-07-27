@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Политика конфиденциальности — PRIMELAB AI</title>
+  <meta name="description" content="Политика конфиденциальности PRIMELAB AI. Порядок обработки персональных данных и меры по обеспечению их безопасности.">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <style>
+    @font-face { font-family: 'Inter'; src: url('fonts/inter-400.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+    @font-face { font-family: 'Inter'; src: url('fonts/inter-500.woff2') format('woff2'); font-weight: 500; font-display: swap; }
+    @font-face { font-family: 'Inter'; src: url('fonts/inter-600.woff2') format('woff2'); font-weight: 600; font-display: swap; }
+    @font-face { font-family: 'Inter'; src: url('fonts/inter-700.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+    @font-face { font-family: 'Manrope'; src: url('fonts/manrope-600.woff2') format('woff2'); font-weight: 600; font-display: swap; }
+    @font-face { font-family: 'Manrope'; src: url('fonts/manrope-700.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+    @font-face { font-family: 'Manrope'; src: url('fonts/manrope-800.woff2') format('woff2'); font-weight: 800; font-display: swap; }
+    @font-face { font-family: 'Space Grotesk'; src: url('fonts/space-grotesk-500.woff2') format('woff2'); font-weight: 500; font-display: swap; }
+    :root {
+      --bg: #0B0F14;
+      --surface: #0F1720;
+      --surface-light: #151E2A;
+      --border: rgba(148, 163, 184, 0.14);
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --accent-blue: #3B82F6;
+      --accent-cyan: #06B6D4;
+      --radius: 16px;
+      --max-width: 900px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    a { color: var(--accent-cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(11, 15, 20, 0.92);
+      backdrop-filter: blur(16px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .header-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 18px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      font-size: 20px;
+      color: var(--text);
+      letter-spacing: -0.02em;
+    }
+    .logo span { color: var(--accent-cyan); }
+    .nav { display: flex; gap: 24px; font-size: 14px; }
+    .nav a { color: var(--muted); }
+    .nav a:hover { color: var(--accent-cyan); }
+    main {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+    .doc-meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 32px;
+      font-family: 'Space Grotesk', monospace;
+    }
+    h1 {
+      font-family: 'Manrope', sans-serif;
+      font-size: clamp(28px, 5vw, 40px);
+      font-weight: 800;
+      margin: 0 0 16px;
+      line-height: 1.15;
+    }
+    h2 {
+      font-family: 'Manrope', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      margin: 48px 0 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    h3 {
+      font-family: 'Manrope', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      margin: 32px 0 12px;
+    }
+    p { margin: 0 0 16px; }
+    ul, ol {
+      margin: 0 0 16px;
+      padding-left: 24px;
+    }
+    li { margin-bottom: 8px; }
+    .contacts {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin-top: 48px;
+    }
+    .contacts h2 { margin-top: 0; border-bottom: none; }
+    .contacts ul { list-style: none; padding: 0; }
+    .contacts li { margin-bottom: 6px; color: var(--muted); }
+    .contacts strong { color: var(--text); }
+    .footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .footer-links { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 12px; }
+    @media (max-width: 640px) {
+      .header-inner { flex-direction: column; gap: 12px; align-items: flex-start; }
+      main { padding: 40px 20px; }
+      .nav { flex-wrap: wrap; gap: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="/" class="logo"><span>PRIME</span>LAB AI</a>
+      <nav class="nav">
+        <a href="/">Главная</a>
+        <a href="/offer">Оферта</a>
+        <a href="/registry">Реестр</a>
+        <a href="mailto:info@primelab-ai.com">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="doc-meta">Дата обновления: 2026-07-17 | Версия: 1.0</div>
+    <h1>Политика конфиденциальности Primelab AI</h1>
+
+    <h2>1. Общие положения</h2>
+    <p><strong>1.1.</strong> Настоящая Политика конфиденциальности (далее — «Политика») определяет порядок обработки персональных данных, меры по обеспечению их безопасности, а также права субъектов персональных данных самозанятого <strong>Ившина Михаила Вениаминовича</strong> (ИНН 343800010504), ведущего деятельность под брендом <strong>Primelab AI</strong> (далее — «Оператор»).</p>
+    <p><strong>1.2.</strong> Политика разработана в соответствии с:</p>
+    <ul>
+      <li>Федеральным законом от 27.07.2006 №152-ФЗ «О персональных данных»;</li>
+      <li>Постановлением Правительства РФ от 01.11.2012 №1119;</li>
+      <li>иными нормативными актами РФ в области персональных данных.</li>
+    </ul>
+    <p><strong>1.3.</strong> Политика действует в отношении всех ПДн, которые Оператор получает от субъектов через сайт <a href="https://primelab-ai.com">primelab-ai.com</a>, по электронной почте, в мессенджерах и в ходе делового общения.</p>
+
+    <h2>2. Какие данные мы собираем</h2>
+    <h3>2.1. Через формы на сайте</h3>
+    <ul>
+      <li>имя;</li>
+      <li>e-mail;</li>
+      <li>телефон;</li>
+      <li>текст сообщения;</li>
+      <li>(опционально) название компании.</li>
+    </ul>
+    <h3>2.2. Автоматически при посещении сайта</h3>
+    <ul>
+      <li>IP-адрес;</li>
+      <li>тип браузера и ОС;</li>
+      <li>страницы, на которых побывал пользователь;</li>
+      <li>источник перехода (referrer).</li>
+    </ul>
+    <p>Эти данные собираются исключительно для обеспечения работы сайта и формирования технических журналов сервера. На текущий момент сторонние аналитические сервисы не подключены.</p>
+    <h3>2.3. В ходе делового общения</h3>
+    <p>Имя, должность, контакты лица, с которым ведётся переписка; сведения, которые субъект сообщает о компании и задаче.</p>
+    <h3>2.4. При заключении и исполнении договоров</h3>
+    <p>Реквизиты юридического лица или ИП (наименование, ИНН, КПП, ОГРН, расчётный счёт); контактные данные подписанта.</p>
+
+    <h2>3. Цели обработки</h2>
+    <ul>
+      <li>Связь с субъектом ПДн: ответы на обращения, отправка КП, follow-up.</li>
+      <li>Заключение и исполнение договоров.</li>
+      <li>Формирование чеков в приложении «Мой налог» (ФНС) в рамках НПД.</li>
+      <li>Улучшение качества сайта и сервиса.</li>
+      <li>Аналитика посещений (в анонимной форме).</li>
+      <li>Исполнение требований закона (бухгалтерский и налоговый учёт).</li>
+    </ul>
+
+    <h2>4. Правовые основания</h2>
+    <p>Обработка осуществляется на основании:</p>
+    <ul>
+      <li>согласия субъекта ПДн (при заполнении форм);</li>
+      <li>необходимости исполнения договора, стороной которого является субъект;</li>
+      <li>необходимости исполнения обязанностей, предусмотренных законом.</li>
+    </ul>
+
+    <h2 id="ai">5. Использование искусственного интеллекта и автоматизированная обработка</h2>
+    <h3>5.1. Цели использования</h3>
+    <p>Оператор использует ИИ для:</p>
+    <ul>
+      <li><strong>маршрутизации входящих обращений</strong> — определения темы обращения и его приоритета;</li>
+      <li><strong>суммаризации длинных текстов</strong> — при обработке длинных переписок или документов;</li>
+      <li><strong>первичного анализа отзывов</strong> — выявления тональности и тематики;</li>
+      <li><strong>генерации черновиков ответов</strong> — Оператор проверяет и редактирует перед отправкой.</li>
+    </ul>
+    <p>ИИ <strong>не принимает окончательных юридически значимых решений</strong> за человека. Все значимые действия согласовываются с Оператором.</p>
+    <h3>5.2. Гибридная AI-инфраструктура</h3>
+    <ul>
+      <li><strong>Локальный ИИ-контур</strong> — модели, развёрнутые на рабочей станции Оператора (RTX 5080, 64 GB RAM) и/или на оборудовании Клиента. Данные в этом контуре не покидают периметр Оператора.</li>
+      <li><strong>Облачные сервисы</strong> — только для задач, прямо согласованных с субъектом ПДн. Перед передачей в облако данные проходят автоматическое обезличивание.</li>
+    </ul>
+    <h3>5.3. Изоляция данных</h3>
+    <ul>
+      <li>Данные субъектов не используются для обучения публичных моделей ИИ (ChatGPT, Gemini, Midjourney и аналоги).</li>
+      <li>В облачных сервисах используются только корпоративные (Enterprise) версии с подписанными соглашениями о неразглашении (DPA).</li>
+    </ul>
+    <h3>5.4. Право на отказ</h3>
+    <p>Субъект ПДн вправе в любой момент потребовать, чтобы его обращение обрабатывалось исключительно человеком, без использования ИИ. Для этого достаточно направить запрос на <a href="mailto:privacy@primelab-ai.com">privacy@primelab-ai.com</a> с темой «Без ИИ». Срок ответа — 7 (семь) рабочих дней.</p>
+    <h3>5.5. AI-чатбот</h3>
+    <p>При первом обращении к чатботу пользователь видит уведомление:</p>
+    <blockquote style="border-left: 3px solid var(--accent-cyan); padding-left: 16px; color: var(--muted); margin: 16px 0;">
+      Здравствуйте! Я — виртуальный ассистент Primelab AI, работаю на базе искусственного интеллекта. Помогу ответить на частые вопросы или соединю с живым менеджером. Пожалуйста, не отправляйте в этот чат пароли, номера банковских карт и другие чувствительные данные.
+    </blockquote>
+
+    <h2>6. Хранение и защита данных</h2>
+    <p><strong>6.1.</strong> ПДн хранятся на локальной рабочей станции Оператора и/или на серверах, расположенных на территории Российской Федерации, в соответствии с требованиями 152-ФЗ.</p>
+    <p><strong>6.2.</strong> Доступ к ПДн имеет только Оператор (самозанятый Ившин М. В.). Привлечение третьих лиц к обработке допускается только по поручению Оператора и с согласия субъекта.</p>
+    <p><strong>6.3.</strong> Применяются технические меры защиты:</p>
+    <ul>
+      <li>шифрование данных при передаче (TLS 1.2+);</li>
+      <li>шифрование системного диска средствами ОС;</li>
+      <li>двухфакторная аутентификация для всех учётных записей с доступом к ПДн;</li>
+      <li>регулярное резервное копирование;</li>
+      <li>аудит действий с ПДн (audit logs) — локальный шлюз primelab-ai-gateway пишет в SQLite каждое обращение к ИИ.</li>
+    </ul>
+
+    <h2>7. Передача третьим лицам</h2>
+    <p><strong>7.1.</strong> Оператор не передаёт ПДн третьим лицам, кроме случаев:</p>
+    <ul>
+      <li>получено согласие субъекта;</li>
+      <li>передача необходима для исполнения договора;</li>
+      <li>передача предусмотрена законом (по запросу госорганов в установленном порядке).</li>
+    </ul>
+    <p><strong>7.2.</strong> При работе с подрядчиками (в т.ч. облачными провайдерами) используются соглашения о конфиденциальности и обработке ПДн (DPA).</p>
+
+    <h2>8. Сроки хранения</h2>
+    <ul>
+      <li>Данные формы на сайте — до завершения обработки обращения + 12 месяцев.</li>
+      <li>Данные по договору — 5 лет после окончания договора (бухгалтерский и налоговый учёт).</li>
+      <li>Аналитика посещений — 12 месяцев.</li>
+      <li>Cookies — согласно настройкам браузера пользователя.</li>
+    </ul>
+
+    <h2>9. Права субъекта ПДн</h2>
+    <p>Субъект вправе:</p>
+    <ul>
+      <li>получить информацию об обработке своих ПДн;</li>
+      <li>потребовать уточнения, блокирования или уничтожения ПДн;</li>
+      <li>отозвать согласие на обработку;</li>
+      <li>обжаловать действия Оператора в Роскомнадзоре.</li>
+    </ul>
+    <p>Для реализации прав — направьте запрос на <a href="mailto:privacy@primelab-ai.com">privacy@primelab-ai.com</a>. Срок ответа — 30 (тридцать) календарных дней.</p>
+
+    <h2>10. Cookies</h2>
+    <p>Сайт использует cookies для корректной работы (сессии, предпочтения). На текущий момент сторонние аналитические сервисы не подключены.</p>
+    <p>При первом посещении сайта пользователю отображается баннер с уведомлением об использовании cookies и ссылкой на Политику конфиденциальности. Продолжая пользоваться сайтом, пользователь соглашается с использованием cookies.</p>
+    <p>Пользователь может отключить cookies в настройках браузера — это не повлияет на основной контент сайта, но может ограничить работу форм.</p>
+
+    <h2>11. Изменения в Политике</h2>
+    <p>Оператор вправе вносить изменения в Политику. Актуальная версия — на <a href="https://primelab-ai.com/privacy">primelab-ai.com/privacy</a>. Дата последнего обновления указана вверху страницы.</p>
+
+    <div class="contacts">
+      <h2>Контакты Оператора</h2>
+      <ul>
+        <li><strong>Самозанятый Ившин Михаил Вениаминович</strong> (бренд Primelab AI)</li>
+        <li>ИНН: <strong>343800010504</strong></li>
+        <li>E-mail по вопросам ПДн: <a href="mailto:privacy@primelab-ai.com">privacy@primelab-ai.com</a></li>
+        <li>E-mail для общих обращений: <a href="mailto:info@primelab-ai.com">info@primelab-ai.com</a></li>
+        <li>Сайт: <a href="https://primelab-ai.com">primelab-ai.com</a></li>
+        <li>Адрес для корреспонденции: по запросу через <a href="mailto:privacy@primelab-ai.com">privacy@primelab-ai.com</a></li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="/">Главная</a>
+      <a href="/offer">Публичная оферта</a>
+      <a href="/registry">Реестр обработок</a>
+      <a href="mailto:info@primelab-ai.com">info@primelab-ai.com</a>
+    </div>
+    <div>© 2026 PRIMELAB AI. Все права защищены.</div>
+  </footer>
+</body>
+</html>
