@@ -1,0 +1,29 @@
+RewriteEngine On
+
+# Не показывать листинг и служебные файлы
+Options -Indexes
+
+<FilesMatch "(^\.|\.bak$|\.orig$|\.tmp$)">
+  Require all denied
+</FilesMatch>
+
+# Убрать дубли со слешем в конце
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)/$ /$1 [L,R=301]
+
+# Скрыть расширение .html
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+)$ $1.html [L]
+
+# Кеширование статики
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|css|js|png|jpg|jpeg|webp|svg|woff|woff2)$">
+    Header set Cache-Control "public, max-age=3600"
+  </FilesMatch>
+  <FilesMatch "\.php$">
+    Header set Cache-Control "no-store"
+    Header set X-Content-Type-Options "nosniff"
+  </FilesMatch>
+</IfModule>

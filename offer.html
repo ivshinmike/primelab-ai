@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Публичная оферта — PRIMELAB AI</title>
+  <meta name="description" content="Публичная оферта агентства PRIMELAB AI. Условия оказания услуг по внедрению ИИ и автоматизации бизнес-процессов.">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <style>
+    @font-face { font-family: 'Inter'; src: url('fonts/inter-400.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+    @font-face { font-family: 'Inter'; src: url('fonts/inter-500.woff2') format('woff2'); font-weight: 500; font-display: swap; }
+    @font-face { font-family: 'Inter'; src: url('fonts/inter-600.woff2') format('woff2'); font-weight: 600; font-display: swap; }
+    @font-face { font-family: 'Inter'; src: url('fonts/inter-700.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+    @font-face { font-family: 'Manrope'; src: url('fonts/manrope-600.woff2') format('woff2'); font-weight: 600; font-display: swap; }
+    @font-face { font-family: 'Manrope'; src: url('fonts/manrope-700.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+    @font-face { font-family: 'Manrope'; src: url('fonts/manrope-800.woff2') format('woff2'); font-weight: 800; font-display: swap; }
+    @font-face { font-family: 'Space Grotesk'; src: url('fonts/space-grotesk-500.woff2') format('woff2'); font-weight: 500; font-display: swap; }
+    :root {
+      --bg: #0B0F14;
+      --surface: #0F1720;
+      --surface-light: #151E2A;
+      --border: rgba(148, 163, 184, 0.14);
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --accent-blue: #3B82F6;
+      --accent-cyan: #06B6D4;
+      --radius: 16px;
+      --max-width: 900px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    a { color: var(--accent-cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(11, 15, 20, 0.92);
+      backdrop-filter: blur(16px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .header-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 18px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      font-size: 20px;
+      color: var(--text);
+      letter-spacing: -0.02em;
+    }
+    .logo span { color: var(--accent-cyan); }
+    .nav { display: flex; gap: 24px; font-size: 14px; }
+    .nav a { color: var(--muted); }
+    .nav a:hover { color: var(--accent-cyan); }
+    main {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+    .doc-meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 32px;
+      font-family: 'Space Grotesk', monospace;
+    }
+    h1 {
+      font-family: 'Manrope', sans-serif;
+      font-size: clamp(28px, 5vw, 40px);
+      font-weight: 800;
+      margin: 0 0 16px;
+      line-height: 1.15;
+    }
+    h2 {
+      font-family: 'Manrope', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      margin: 48px 0 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    h3 {
+      font-family: 'Manrope', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      margin: 32px 0 12px;
+    }
+    p { margin: 0 0 16px; }
+    ul, ol {
+      margin: 0 0 16px;
+      padding-left: 24px;
+    }
+    li { margin-bottom: 8px; }
+    .requisites {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin-top: 48px;
+    }
+    .requisites h2 { margin-top: 0; border-bottom: none; }
+    .requisites ul { list-style: none; padding: 0; }
+    .requisites li { margin-bottom: 6px; color: var(--muted); }
+    .requisites strong { color: var(--text); }
+    .footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .footer-links { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 12px; }
+    @media (max-width: 640px) {
+      .header-inner { flex-direction: column; gap: 12px; align-items: flex-start; }
+      main { padding: 40px 20px; }
+      .nav { flex-wrap: wrap; gap: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="/" class="logo"><span>PRIME</span>LAB AI</a>
+      <nav class="nav">
+        <a href="/">Главная</a>
+        <a href="/privacy">Политика</a>
+        <a href="/registry">Реестр</a>
+        <a href="mailto:info@primelab-ai.com">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="doc-meta">Дата обновления: 2026-07-17 | Действует с момента публикации</div>
+    <h1>Публичная оферта Primelab AI</h1>
+
+    <h2>1. Общие положения</h2>
+    <p><strong>1.1.</strong> Настоящая Публичная оферта (далее — «Оферта») определяет условия оказания услуг по внедрению технологий искусственного интеллекта (ИИ) и автоматизации бизнес-процессов.</p>
+    <p><strong>1.2.</strong> Исполнитель — самозанятый <strong>Ившин Михаил Вениаминович</strong> (ИНН 343800010504), применяющий специальный налоговый режим «Налог на профессиональный доход» (далее — НПД), использующий в деловом обороте бренд <strong>Primelab AI</strong>.</p>
+    <p><strong>1.3.</strong> Акцептом Оферты является оплата услуг Исполнителя и/или подтверждение условий подписью на Договоре.</p>
+    <p><strong>1.4.</strong> Оферта действует с момента публикации на сайте <a href="https://primelab-ai.com">primelab-ai.com</a> и до отзыва Исполнителем.</p>
+
+    <h2>2. Термины</h2>
+    <ul>
+      <li><strong>Исполнитель</strong> — самозанятый Ившин М. В., бренд Primelab AI.</li>
+      <li><strong>Клиент</strong> — юридическое или физическое лицо, акцептовавшее Оферту.</li>
+      <li><strong>Услуги</strong> — работы по анализу бизнес-процессов, проектированию, разработке, внедрению и сопровождению решений на основе ИИ.</li>
+      <li><strong>ИИ-решение</strong> — программный продукт или настроенный сервис, использующий модели искусственного интеллекта для автоматизации задач Клиента.</li>
+      <li><strong>ПДн</strong> — персональные данные в значении Федерального закона №152-ФЗ «О персональных данных».</li>
+    </ul>
+
+    <h2>3. Предмет Оферты</h2>
+    <p><strong>3.1.</strong> Исполнитель обязуется по заданию Клиента оказать Услуги, указанные в Коммерческом предложении (далее — «КП»), а Клиент — принять и оплатить их.</p>
+    <p><strong>3.2.</strong> Объём, сроки и стоимость работ фиксируются в КП, которое является неотъемлемой частью настоящей Оферты.</p>
+    <p><strong>3.3.</strong> Исполнитель вправе привлекать третьих лиц (субподрядчиков) для выполнения отдельных работ, оставаясь ответственным за результат перед Клиентом. Привлечение субподрядчиков допускается без отдельного согласования Клиента, если это необходимо для исполнения КП. Исполнитель, самостоятельно неся ответственность за результат, уведомляет Клиента о привлечении субподрядчика в разумный срок.</p>
+
+    <h2>4. Порядок оказания услуг</h2>
+    <p><strong>4.1.</strong> Этапы оказания услуг: Анализ → Проектирование → Разработка → Интеграция → Тестирование → Запуск → Поддержка. Конкретный состав и сроки — в КП.</p>
+    <p><strong>4.2.</strong> Промежуточные результаты согласовываются с Клиентом по итогам каждого этапа. Согласование — по e-mail или в мессенджере, с фиксацией в карточке проекта.</p>
+    <p><strong>4.3.</strong> Клиент обязуется предоставить доступы, данные и обратную связь в сроки, указанные в КП. Задержки со стороны Клиента сдвигают сроки этапов.</p>
+
+    <h2>5. Стоимость и порядок расчётов</h2>
+    <p><strong>5.1.</strong> Стоимость Услуг — в рублях, согласно КП. НДС не облагается. Налог уплачивается Исполнителем по ставкам, установленным для специального режима НПД.</p>
+    <p><strong>5.2.</strong> Порядок оплаты: предоплата перед началом каждого этапа в размере, указанном в КП (обычно 30–50%). По согласованию с Клиентом — оплата по факту выполнения этапа.</p>
+    <p><strong>5.3.</strong> Возврат оплаты — по письменному заявлению Клиента, за вычетом фактически понесённых Исполнителем расходов.</p>
+    <p><strong>5.4.</strong> <strong>Лимит дохода по НПД</strong> — 2 400 000 ₽ в год. При превышении лимита Исполнитель вправе отказаться от исполнения Оферты в одностороннем порядке, уведомив Клиента в порядке, установленном п. 11.3.</p>
+    <p><strong>5.5.</strong> <strong>Подтверждение оплаты</strong> — чек, сформированный в приложении «Мой налог» (ФНС), направляется Клиенту на e-mail в течение 24 часов с момента получения оплаты.</p>
+
+    <h2>6. Конфиденциальность</h2>
+    <p><strong>6.1.</strong> Стороны обязуются не разглашать конфиденциальную информацию, полученную в ходе сотрудничества: коммерческие данные, внутренние процессы, клиентские базы, договоры, исходные коды.</p>
+    <p><strong>6.2.</strong> Обязательство о конфиденциальности действует 3 (три) года после окончания оказания услуг.</p>
+    <p><strong>6.3.</strong> Передача третьим лицам допускается только с письменного согласия другой стороны, за исключением случаев, предусмотренных законом.</p>
+
+    <h2>7. Обработка данных и использование технологий ИИ</h2>
+    <p><strong>7.1.</strong> Принимая условия настоящей Оферты, Клиент даёт согласие на обработку своих персональных данных, а также на использование технологий искусственного интеллекта (ИИ) для целей, указанных в Политике конфиденциальности.</p>
+    <p><strong>7.2.</strong> Исполнитель вправе применять алгоритмы машинного обучения и нейросети для первичной классификации обращений, анализа текстов и генерации черновиков ответов.</p>
+    <h3>7.3. Гибридная AI-инфраструктура</h3>
+    <ul>
+      <li><strong>Локальный ИИ-контур</strong> — модели, развёрнутые на рабочей станции Исполнителя (RTX 5080, 64 GB RAM) и/или на оборудовании Клиента, без передачи данных третьим лицам и публичным сервисам.</li>
+      <li><strong>Облачные сервисы</strong> — только для задач, прямо согласованных с Клиентом, с обязательным обезличиванием (удаление ФИО, контактов, реквизитов) перед передачей. Перечень допустимых облачных сервисов согласовывается сторонами в КП или в отдельном письме.</li>
+    </ul>
+    <h3>7.4. Гарантии Исполнителя</h3>
+    <ul>
+      <li>Данные Клиента не передаются в публичные, общедоступные нейросетевые модели (включая публичные версии ChatGPT, Gemini, Midjourney и аналоги) в целях их дообучения.</li>
+      <li>При использовании облачных сервисов данные проходят автоматическое обезличивание до передачи в модель.</li>
+      <li>ИИ-система не принимает окончательных юридически значимых решений за человека. Все значимые действия согласовываются с ответственным сотрудником Клиента.</li>
+    </ul>
+    <p><strong>7.5.</strong> Клиент вправе в любой момент потребовать, чтобы его данные обрабатывались исключительно в локальном ИИ-контуре Исполнителя, без привлечения облачных сервисов. Для этого достаточно направить запрос на <a href="mailto:privacy@primelab-ai.com">privacy@primelab-ai.com</a>.</p>
+
+    <h2>8. Локализация персональных данных (152-ФЗ)</h2>
+    <p><strong>8.1.</strong> Первичный сбор и хранение ПДн граждан РФ осуществляется на локальной рабочей станции Исполнителя и/или на серверах, расположенных на территории Российской Федерации, в соответствии с требованиями Федерального закона №152-ФЗ.</p>
+    <p><strong>8.2.</strong> В случае использования облачных сервисов, серверы которых расположены за пределами РФ, Исполнитель обязуется передавать в такие сервисы исключительно обезличенные данные, не позволяющие идентифицировать Клиента.</p>
+    <p><strong>8.3.</strong> Срок хранения ПДн — не дольше, чем необходимо для целей обработки, указанных в Политике конфиденциальности.</p>
+
+    <h2>9. Права и обязанности сторон</h2>
+    <p><strong>Исполнитель обязуется:</strong></p>
+    <ul>
+      <li>оказать Услуги качественно и в срок;</li>
+      <li>информировать Клиента о ходе работ;</li>
+      <li>обеспечить конфиденциальность данных;</li>
+      <li>не передавать ПДн Клиента в публичные ИИ-сервисы;</li>
+      <li>формировать чеки в приложении «Мой налог» в установленные законом сроки.</li>
+    </ul>
+    <p><strong>Клиент обязуется:</strong></p>
+    <ul>
+      <li>своевременно оплачивать Услуги;</li>
+      <li>предоставлять необходимые доступы и данные;</li>
+      <li>не использовать ИИ-решение для целей, нарушающих закон.</li>
+    </ul>
+
+    <h2>10. Ограничение ответственности</h2>
+    <p><strong>10.1.</strong> Исполнитель не несёт ответственности за: перебои в работе сторонних сервисов, от которых зависит ИИ-решение; убытки Клиента, вызванные некорректной настройкой Клиентом переданной системы; действия третьих лиц, получивших доступ к учётным записям Клиента.</p>
+    <p><strong>10.2.</strong> Совокупная ответственность Исполнителя ограничена суммой оплаты, фактически полученной по соответствующему КП за последние 6 (шесть) месяцев.</p>
+
+    <h2>11. Расторжение</h2>
+    <p><strong>11.1.</strong> Клиент вправе отказаться от Услуг, уведомив Исполнителя за 14 (четырнадцать) календарных дней. Оплата за фактически выполненные работы не возвращается.</p>
+    <p><strong>11.2.</strong> Исполнитель вправе отказаться от дальнейшего оказания Услуг при нарушении Клиентом сроков оплаты более чем на 30 (тридцать) календарных дней.</p>
+    <p><strong>11.3.</strong> Исполнитель вправе отказаться от исполнения Оферты в одностороннем порядке при превышении установленного законом лимита дохода по НПД (2 400 000 ₽ в год), уведомив Клиента за 30 (тридцать) календарных дней.</p>
+
+    <h2>12. Заключительные положения</h2>
+    <p><strong>12.1.</strong> Оферта регулируется законодательством Российской Федерации.</p>
+    <p><strong>12.2.</strong> Все споры решаются путём переговоров, при недостижении согласия — в суде по месту жительства Исполнителя.</p>
+    <p><strong>12.3.</strong> Оферта может быть изменена Исполнителем без предварительного уведомления. Актуальная версия — на сайте <a href="https://primelab-ai.com/offer">primelab-ai.com/offer</a>.</p>
+
+    <div class="requisites">
+      <h2>Реквизиты Исполнителя</h2>
+      <ul>
+        <li><strong>Самозанятый Ившин Михаил Вениаминович</strong></li>
+        <li>Бренд: <strong>Primelab AI</strong></li>
+        <li>ИНН: <strong>343800010504</strong></li>
+        <li>Режим налогообложения: НПД (налог на профессиональный доход)</li>
+        <li>E-mail: <a href="mailto:info@primelab-ai.com">info@primelab-ai.com</a></li>
+        <li>По вопросам ПДн: <a href="mailto:privacy@primelab-ai.com">privacy@primelab-ai.com</a></li>
+        <li>Сайт: <a href="https://primelab-ai.com">primelab-ai.com</a></li>
+        <li>Адрес для корреспонденции: по запросу через <a href="mailto:privacy@primelab-ai.com">privacy@primelab-ai.com</a></li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="/">Главная</a>
+      <a href="/privacy">Политика конфиденциальности</a>
+      <a href="/registry">Реестр обработок</a>
+      <a href="mailto:info@primelab-ai.com">info@primelab-ai.com</a>
+    </div>
+    <div>© 2026 PRIMELAB AI. Все права защищены.</div>
+  </footer>
+</body>
+</html>
